@@ -19,6 +19,14 @@ independent NAB numeric check, this clears the five-claim evidence gate. The
 remaining work is final logbook/hygiene capture, public GitHub handoff, and
 canonical queue enqueue.
 
+## Public handoff complete — pause requested
+
+Public repository: `https://github.com/MachineLearning-Nerd/icml26-repro-xQLcklRDfM-atc`
+(final handoff commit `039a9e8d8c53b88f42f246808c29bffd2fe98c32`). The canonical
+locked enqueue tool added `xQLcklRDfM` as backlog entry 73. The shared drain,
+not this paper session, owns Hugging Face publication. Per the user's latest
+instruction, no follow-on paper will be started after this handoff.
+
 ## Active full-scale run
 
 - Job: `6a5e0eb9d216bd6f3a2035f7`.

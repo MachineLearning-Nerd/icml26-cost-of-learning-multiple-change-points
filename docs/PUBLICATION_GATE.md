@@ -17,7 +17,7 @@ is evidenced from current artifacts.
 | C5 independent result | Hash-pinned CSV; separate ATC/sliding/discount calculation and reference-target control | complete locally |
 | Logbook | Index, 5 claim pages, methods, controls, conclusion; clean relative run captures | final capture pending |
 | Hygiene | `pytest` (10 passing), no secret-pattern findings, clean control-repo diff; manifest checks and captured-command review | manifest readbacks and tests complete; final control-repo check pending |
-| Public handoff | First public GitHub push, then atomic canonical backlog enqueue | ready after final logbook/hygiene capture |
+| Public handoff | First public GitHub push, then atomic canonical backlog enqueue | complete: public GitHub and canonical backlog entry 73 |
 
 Remote job `6a5df056d216bd6f3a2032e3` is the only current producer of the C4
 literal source evidence. Its predecessor `6a5df01ebee6ee1cf4ed234e` failed
