@@ -1,0 +1,22 @@
+{
+  "atc_alarm_count": 11,
+  "change_points": [
+    377,
+    420,
+    592,
+    3575
+  ],
+  "csv_sha256": "749a15c2e1a4543c21fee9cbf3338cd8a7ed5f5f8a1308b9b099b06c2c66e66b",
+  "discount_over_atc": 17.430495680808637,
+  "n_observations": 4032,
+  "raw_reference_negative_control": {
+    "ATC": 13525.640106059082,
+    "W1": 5.918681483781243e-20
+  },
+  "scores": {
+    "ATC": 9061.12335431509,
+    "discounted_mean_rho_0.98": 157939.87149066344,
+    "sliding_window_W30": 64344.86082651272
+  },
+  "sliding_over_atc": 7.101201287130739
+}

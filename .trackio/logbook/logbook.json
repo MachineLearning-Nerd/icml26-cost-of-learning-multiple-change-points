@@ -1,0 +1,66 @@
+{
+  "schema_version": 1,
+  "title": "Repro - The Cost of Learning Under Multiple Change Points",
+  "emoji": "🎯",
+  "space_id": null,
+  "paper": null,
+  "tags": [],
+  "updated_at": "2026-07-20T16:08:34+00:00",
+  "root": {
+    "slug": "index",
+    "title": "Repro - The Cost of Learning Under Multiple Change Points",
+    "file": "pages/index.md",
+    "children": [
+      {
+        "slug": "methods",
+        "title": "Methods",
+        "file": "pages/methods/page.md",
+        "children": []
+      },
+      {
+        "slug": "claim-1-atc-upper-bound",
+        "title": "Claim 1 — ATC upper bound",
+        "file": "pages/claim-1-atc-upper-bound/page.md",
+        "children": []
+      },
+      {
+        "slug": "claim-2-minimax-lower-bound",
+        "title": "Claim 2 — minimax lower bound",
+        "file": "pages/claim-2-minimax-lower-bound/page.md",
+        "children": []
+      },
+      {
+        "slug": "claim-3-endogenous-confounding",
+        "title": "Claim 3 — endogenous confounding",
+        "file": "pages/claim-3-endogenous-confounding/page.md",
+        "children": []
+      },
+      {
+        "slug": "claim-4-full-synthetic-scaling",
+        "title": "Claim 4 — full synthetic scaling",
+        "file": "pages/claim-4-full-synthetic-scaling/page.md",
+        "children": []
+      },
+      {
+        "slug": "claim-5-nab-benchmark",
+        "title": "Claim 5 — NAB benchmark",
+        "file": "pages/claim-5-nab-benchmark/page.md",
+        "children": []
+      },
+      {
+        "slug": "negative-controls",
+        "title": "Negative controls",
+        "file": "pages/negative-controls/page.md",
+        "children": []
+      },
+      {
+        "slug": "conclusion",
+        "title": "Conclusion",
+        "file": "pages/conclusion/page.md",
+        "children": []
+      }
+    ]
+  },
+  "agent_view_tokens": 4870,
+  "revision": "1784563714527065428"
+}

@@ -1,0 +1,15 @@
+[md] ATC algorithm                                        T=   600  mean=   223.884  SE=   0.394  miss=  1.99± 0.00  FA=  0.00± 0.00  delay_det=7.3±0.1  delay_cens=46.1±0.0  detect_rate=0.60±0.00
+[md] Efficient ATC                                        T=   600  mean=   247.635  SE=   0.477  miss=  2.00± 0.00  FA=  0.00± 0.00  delay_det=8.3±0.0  delay_cens=46.8±0.0  detect_rate=0.60±0.00
+[md] ATC algorithm                                        T=  1200  mean=   263.829  SE=   0.430  miss=  1.88± 0.00  FA=  0.00± 0.00  delay_det=15.8±0.3  delay_cens=85.6±0.1  detect_rate=0.62±0.00
+[md] Efficient ATC                                        T=  1200  mean=   291.091  SE=   0.501  miss=  1.94± 0.00  FA=  0.00± 0.00  delay_det=12.8±0.2  delay_cens=87.7±0.1  detect_rate=0.61±0.00
+[md] ATC algorithm                                        T=  2400  mean=   309.615  SE=   0.465  miss=  1.24± 0.01  FA=  0.00± 0.00  delay_det=96.1±0.9  delay_cens=119.0±0.6  detect_rate=0.75±0.00
+[md] Efficient ATC                                        T=  2400  mean=   342.550  SE=   0.547  miss=  1.43± 0.01  FA=  0.00± 0.00  delay_det=78.6±0.9  delay_cens=134.8±0.6  detect_rate=0.71±0.00
+[md] ATC algorithm                                        T=  4800  mean=   343.859  SE=   0.508  miss=  1.00± 0.00  FA=  0.00± 0.00  delay_det=115.9±0.6  delay_cens=94.8±0.4  detect_rate=0.80±0.00
+[md] Efficient ATC                                        T=  4800  mean=   387.674  SE=   0.580  miss=  1.00± 0.00  FA=  0.00± 0.00  delay_det=142.8±0.7  delay_cens=116.6±0.5  detect_rate=0.80±0.00
+[md] ATC algorithm                                        T=  7000  mean=   360.267  SE=   0.525  miss=  1.00± 0.00  FA=  0.00± 0.00  delay_det=109.0±0.4  delay_cens=89.2±0.3  detect_rate=0.80±0.00
+[md] Efficient ATC                                        T=  7000  mean=   410.674  SE=   0.607  miss=  1.00± 0.00  FA=  0.00± 0.00  delay_det=140.3±0.6  delay_cens=114.2±0.5  detect_rate=0.80±0.00
+[md] ATC algorithm                                        T=  9000  mean=   370.203  SE=   0.528  miss=  1.00± 0.00  FA=  0.00± 0.00  delay_det=106.3±0.4  delay_cens=87.1±0.3  detect_rate=0.80±0.00
+[md] Efficient ATC                                        T=  9000  mean=   421.762  SE=   0.599  miss=  1.00± 0.00  FA=  0.00± 0.00  delay_det=134.0±0.5  delay_cens=109.2±0.4  detect_rate=0.80±0.00
+Wrote: /tmp/results/fig3/regret_vs_logT_md.png
+
+[exit=0; elapsed_seconds=14223.535250]

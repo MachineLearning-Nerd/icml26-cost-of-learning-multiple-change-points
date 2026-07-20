@@ -1,0 +1,8 @@
+{
+  "alpha": 0.05,
+  "c1_horizons": [120, 240, 480, 960],
+  "c1_seeds_per_horizon": 12,
+  "c2_exhaustive_total_range": [4, 16],
+  "c3_random_algebra_cases": 50000,
+  "c3_fixed_restart_trials": 1000
+}

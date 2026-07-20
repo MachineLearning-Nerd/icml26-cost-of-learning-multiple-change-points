@@ -1,0 +1,6 @@
+.venv/
+__pycache__/
+.pytest_cache/
+outputs/*.png
+outputs/*.pdf
+.trackio/logbook/.serve.log

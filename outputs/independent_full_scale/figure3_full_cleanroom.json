@@ -1,0 +1,115 @@
+{
+  "command": "clean-room exact+geom_ends, n_mc=5000, T=600 1200 2400 4800 7000 9000, scenario=md, seed=314159",
+  "fits": {
+    "exact": {
+      "intercept": -120.24740047087855,
+      "r2": 0.9942154061943737,
+      "slope": 54.36618651001213
+    },
+    "geom_ends": {
+      "intercept": -169.98975785733614,
+      "r2": 0.9982888578747433,
+      "slope": 65.47374485004092
+    }
+  },
+  "rows": [
+    {
+      "T": 600,
+      "mean_regret": 224.4181049087773,
+      "n_mc": 5000,
+      "scenario": "md",
+      "se": 0.3965634562111405,
+      "variant": "exact"
+    },
+    {
+      "T": 600,
+      "mean_regret": 248.75430635446915,
+      "n_mc": 5000,
+      "scenario": "md",
+      "se": 0.4776921879131381,
+      "variant": "geom_ends"
+    },
+    {
+      "T": 1200,
+      "mean_regret": 263.7519609398063,
+      "n_mc": 5000,
+      "scenario": "md",
+      "se": 0.42757357742125257,
+      "variant": "exact"
+    },
+    {
+      "T": 1200,
+      "mean_regret": 291.0202236170815,
+      "n_mc": 5000,
+      "scenario": "md",
+      "se": 0.5077365606846476,
+      "variant": "geom_ends"
+    },
+    {
+      "T": 2400,
+      "mean_regret": 310.6531353508838,
+      "n_mc": 5000,
+      "scenario": "md",
+      "se": 0.4690544334371129,
+      "variant": "exact"
+    },
+    {
+      "T": 2400,
+      "mean_regret": 343.59509564128393,
+      "n_mc": 5000,
+      "scenario": "md",
+      "se": 0.5471688519539211,
+      "variant": "geom_ends"
+    },
+    {
+      "T": 4800,
+      "mean_regret": 343.03137332364537,
+      "n_mc": 5000,
+      "scenario": "md",
+      "se": 0.5142262828908544,
+      "variant": "exact"
+    },
+    {
+      "T": 4800,
+      "mean_regret": 387.0563809653466,
+      "n_mc": 5000,
+      "scenario": "md",
+      "se": 0.5836099547213197,
+      "variant": "geom_ends"
+    },
+    {
+      "T": 7000,
+      "mean_regret": 359.40772468891265,
+      "n_mc": 5000,
+      "scenario": "md",
+      "se": 0.526139649103748,
+      "variant": "exact"
+    },
+    {
+      "T": 7000,
+      "mean_regret": 410.1730282164199,
+      "n_mc": 5000,
+      "scenario": "md",
+      "se": 0.6022579423952787,
+      "variant": "geom_ends"
+    },
+    {
+      "T": 9000,
+      "mean_regret": 370.80565325004187,
+      "n_mc": 5000,
+      "scenario": "md",
+      "se": 0.5326637027253448,
+      "variant": "exact"
+    },
+    {
+      "T": 9000,
+      "mean_regret": 422.90358739985675,
+      "n_mc": 5000,
+      "scenario": "md",
+      "se": 0.6028653080790843,
+      "variant": "geom_ends"
+    }
+  ],
+  "scope": "independent clean-room full-scale 5000-MC Figure-3 replication",
+  "source_revision_reference": "dec89de28ab566f407b9ead6a4797cee221d5bcc"
+}

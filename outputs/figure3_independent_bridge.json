@@ -1,0 +1,103 @@
+{
+  "fits": {
+    "exact": {
+      "intercept": -120.0036704038896,
+      "r2": 0.9638952636415041,
+      "slope": 54.254582359409774
+    },
+    "geom_ends": {
+      "intercept": -175.12473062969352,
+      "r2": 0.9831530448358253,
+      "slope": 66.34989259916163
+    }
+  },
+  "n_mc": 24,
+  "rows": [
+    {
+      "T": 600,
+      "mean_regret": 222.79086686626044,
+      "n_mc": 24,
+      "se": 4.82855398918407,
+      "variant": "exact"
+    },
+    {
+      "T": 600,
+      "mean_regret": 248.82233889733345,
+      "n_mc": 24,
+      "se": 7.23527955709952,
+      "variant": "geom_ends"
+    },
+    {
+      "T": 1200,
+      "mean_regret": 258.4450829391295,
+      "n_mc": 24,
+      "se": 4.827287923469581,
+      "variant": "exact"
+    },
+    {
+      "T": 1200,
+      "mean_regret": 288.6540435713691,
+      "n_mc": 24,
+      "se": 7.195101893456106,
+      "variant": "geom_ends"
+    },
+    {
+      "T": 2400,
+      "mean_regret": 313.67427704065,
+      "n_mc": 24,
+      "se": 7.2892267191972895,
+      "variant": "exact"
+    },
+    {
+      "T": 2400,
+      "mean_regret": 345.3220242003672,
+      "n_mc": 24,
+      "se": 7.911168297011821,
+      "variant": "geom_ends"
+    },
+    {
+      "T": 4800,
+      "mean_regret": 355.20910926375547,
+      "n_mc": 24,
+      "se": 8.613091099436406,
+      "variant": "exact"
+    },
+    {
+      "T": 4800,
+      "mean_regret": 402.40699695183184,
+      "n_mc": 24,
+      "se": 7.93129034631997,
+      "variant": "geom_ends"
+    },
+    {
+      "T": 7000,
+      "mean_regret": 357.8963496206508,
+      "n_mc": 24,
+      "se": 7.856406380642583,
+      "variant": "exact"
+    },
+    {
+      "T": 7000,
+      "mean_regret": 411.8399367981003,
+      "n_mc": 24,
+      "se": 9.325163049909719,
+      "variant": "geom_ends"
+    },
+    {
+      "T": 9000,
+      "mean_regret": 360.1905435641182,
+      "n_mc": 24,
+      "se": 7.322656719843079,
+      "variant": "exact"
+    },
+    {
+      "T": 9000,
+      "mean_regret": 417.44428991160413,
+      "n_mc": 24,
+      "se": 8.19194052672642,
+      "variant": "geom_ends"
+    }
+  ],
+  "scope": "independent finite bridge; not a replacement for the literal 5,000-MC source run",
+  "seed": 9171
+}

@@ -1,0 +1,6 @@
+Wrote: /tmp/results/nab/atc_alarms_ec2_cpu_utilization_ac20cd_exact.png
+Alarms (11): [183, 380, 421, 593, 1522, 1680, 1849, 2897, 3566, 3568, 3576]
+Wrote: /tmp/results/nab/regret_ec2_cpu_utilization_ac20cd_exact.png
+Wrote: /tmp/results/nab/stacked_ec2_cpu_utilization_ac20cd_exact.png
+
+[exit=0; elapsed_seconds=2.987983]

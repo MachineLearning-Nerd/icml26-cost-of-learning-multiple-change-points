@@ -1,0 +1,23 @@
+{
+  "command": "clean-room exact+geom_ends, n_mc=5000, T=600 1200 2400 4800 7000 9000, scenario=md, seed=314159",
+  "files": [
+    {
+      "bytes": 6500,
+      "path": "cleanroom_source.py",
+      "sha256": "aecacf8f343ed1057a8c93d6c6bb56b080dd9b19f359751d64634940af7febcb"
+    },
+    {
+      "bytes": 2637,
+      "path": "figure3_full_cleanroom.json",
+      "sha256": "b16e2b7aafef73b550138f59e5cfa8621285b1fd057796bb80e63e3825e85380"
+    },
+    {
+      "bytes": 850,
+      "path": "logs/figure3_full_cleanroom.log",
+      "sha256": "ba491d444fef8639eb706925615d3680d85f926c1095a71a139abb9509937a69"
+    }
+  ],
+  "implementation": "clean-room independent Figure-3 runner",
+  "paper_openreview_id": "xQLcklRDfM",
+  "source_revision_reference": "dec89de28ab566f407b9ead6a4797cee221d5bcc"
+}

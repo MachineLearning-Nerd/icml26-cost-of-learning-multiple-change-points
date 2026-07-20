@@ -1,0 +1,52 @@
+{
+  "commands": {
+    "figure3": "python icml/ATC.py --algos exact geom_ends --geom-base 2.0 --n-mc 5000 --T-list 600 1200 2400 4800 7000 9000 --scenario md --seed 123",
+    "nab": "python icml/atc_nab_run.py --csv-path NAB/data/realAWSCloudwatch/ec2_cpu_utilization_ac20cd.csv --algos exact sliding discount --window 30 --window-formula fixed --discount 0.98 --discount-formula fixed --cp-list 377 420 592 3575 --plot-regret --plot-cp --plot-means --no-alarms"
+  },
+  "files": [
+    {
+      "bytes": 129170,
+      "path": "fig3/regret_vs_logT_md.png",
+      "sha256": "5a503e5baeaf645b122aac70219d7d007a7347148bdd0822d174ab0c674614fb"
+    },
+    {
+      "bytes": 680,
+      "path": "logs/checkout.log",
+      "sha256": "9af75d9722acc6c1d96e04c8993deebed2184646e4f4b2a6238859c0bf6b62f1"
+    },
+    {
+      "bytes": 63,
+      "path": "logs/clone.log",
+      "sha256": "a0df271f3504593df78c426f9bb81fd66e2dfef652fa0f7ba1e102d683ee16d5"
+    },
+    {
+      "bytes": 2520,
+      "path": "logs/figure3_full_source.log",
+      "sha256": "6a9dcada6d216d13f78bcc694ac3f69b784cde79fabc27e1bd4eda6670221d99"
+    },
+    {
+      "bytes": 321,
+      "path": "logs/nab_full_source.log",
+      "sha256": "80a9e210bfc011d6c533fee2e55884d2016ab29a50df99741633a96d9a4d5786"
+    },
+    {
+      "bytes": 105279,
+      "path": "nab/atc_alarms_ec2_cpu_utilization_ac20cd_exact.png",
+      "sha256": "bc3288b8e0c66b49d3e1df1b04414d506e54311445998b13474a2f3525b7d54c"
+    },
+    {
+      "bytes": 78942,
+      "path": "nab/regret_ec2_cpu_utilization_ac20cd_exact.png",
+      "sha256": "5ea2ac98e76678ffe48cf827be15c4b9bb0e626fbbad259b1c1f29af42784b92"
+    },
+    {
+      "bytes": 165166,
+      "path": "nab/stacked_ec2_cpu_utilization_ac20cd_exact.png",
+      "sha256": "6c03d33bc22000c4767df148a0f7dbbe2971b0f1adce1c5b942a1326c0e45eb5"
+    }
+  ],
+  "paper_openreview_id": "xQLcklRDfM",
+  "python": "3.12.12 (main, Feb  3 2026, 05:51:02) [GCC 12.2.0]",
+  "source_repository": "https://github.com/gafnito/cost-of-learning-multiple-change-points",
+  "source_revision": "dec89de28ab566f407b9ead6a4797cee221d5bcc"
+}

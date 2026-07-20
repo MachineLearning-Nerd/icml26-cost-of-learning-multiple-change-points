@@ -1,0 +1,125 @@
+{
+  "figure3": {
+    "fits": {
+      "ATC algorithm": {
+        "intercept": -122.37606402253573,
+        "r2": 0.994525936640132,
+        "rows": [
+          {
+            "T": 600,
+            "label": "ATC algorithm",
+            "mean": 223.884,
+            "se": 0.394
+          },
+          {
+            "T": 1200,
+            "label": "ATC algorithm",
+            "mean": 263.829,
+            "se": 0.43
+          },
+          {
+            "T": 2400,
+            "label": "ATC algorithm",
+            "mean": 309.615,
+            "se": 0.465
+          },
+          {
+            "T": 4800,
+            "label": "ATC algorithm",
+            "mean": 343.859,
+            "se": 0.508
+          },
+          {
+            "T": 7000,
+            "label": "ATC algorithm",
+            "mean": 360.267,
+            "se": 0.525
+          },
+          {
+            "T": 9000,
+            "label": "ATC algorithm",
+            "mean": 370.203,
+            "se": 0.528
+          }
+        ],
+        "slope": 54.62529907368536
+      },
+      "Efficient ATC": {
+        "intercept": -172.20433099390846,
+        "r2": 0.998092065931911,
+        "rows": [
+          {
+            "T": 600,
+            "label": "Efficient ATC",
+            "mean": 247.635,
+            "se": 0.477
+          },
+          {
+            "T": 1200,
+            "label": "Efficient ATC",
+            "mean": 291.091,
+            "se": 0.501
+          },
+          {
+            "T": 2400,
+            "label": "Efficient ATC",
+            "mean": 342.55,
+            "se": 0.547
+          },
+          {
+            "T": 4800,
+            "label": "Efficient ATC",
+            "mean": 387.674,
+            "se": 0.58
+          },
+          {
+            "T": 7000,
+            "label": "Efficient ATC",
+            "mean": 410.674,
+            "se": 0.607
+          },
+          {
+            "T": 9000,
+            "label": "Efficient ATC",
+            "mean": 421.762,
+            "se": 0.599
+          }
+        ],
+        "slope": 65.70790811991458
+      }
+    },
+    "manifest_source_revision": "dec89de28ab566f407b9ead6a4797cee221d5bcc",
+    "n_rows": 12
+  },
+  "manifest": {
+    "verified_files": 8
+  },
+  "nab_source": {
+    "manifest_source_revision": "dec89de28ab566f407b9ead6a4797cee221d5bcc",
+    "plots": {
+      "nab/atc_alarms_ec2_cpu_utilization_ac20cd_exact.png": {
+        "bytes": 105279,
+        "dimensions": [
+          2000,
+          800
+        ]
+      },
+      "nab/regret_ec2_cpu_utilization_ac20cd_exact.png": {
+        "bytes": 78942,
+        "dimensions": [
+          2000,
+          800
+        ]
+      },
+      "nab/stacked_ec2_cpu_utilization_ac20cd_exact.png": {
+        "bytes": 165166,
+        "dimensions": [
+          2000,
+          1400
+        ]
+      }
+    },
+    "required_plot_count": 3,
+    "source_log_completed": true
+  }
+}

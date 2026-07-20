@@ -1,0 +1,12 @@
+[md] Clean-room exact T=600 mean=224.418104908777 SE=0.396563456211
+[md] Clean-room geom_ends T=600 mean=248.754306354469 SE=0.477692187913
+[md] Clean-room exact T=1200 mean=263.751960939806 SE=0.427573577421
+[md] Clean-room geom_ends T=1200 mean=291.020223617082 SE=0.507736560685
+[md] Clean-room exact T=2400 mean=310.653135350884 SE=0.469054433437
+[md] Clean-room geom_ends T=2400 mean=343.595095641284 SE=0.547168851954
+[md] Clean-room exact T=4800 mean=343.031373323645 SE=0.514226282891
+[md] Clean-room geom_ends T=4800 mean=387.056380965347 SE=0.583609954721
+[md] Clean-room exact T=7000 mean=359.407724688913 SE=0.526139649104
+[md] Clean-room geom_ends T=7000 mean=410.173028216420 SE=0.602257942395
+[md] Clean-room exact T=9000 mean=370.805653250042 SE=0.532663702725
+[md] Clean-room geom_ends T=9000 mean=422.903587399857 SE=0.602865308079
