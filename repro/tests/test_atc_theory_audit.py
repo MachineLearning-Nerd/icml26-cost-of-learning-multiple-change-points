@@ -36,13 +36,16 @@ def test_snr_algebra_and_wrong_mixture_control():
 
 
 def test_nab_reference_and_baseline_ordering():
+    csv_path = Path(__file__).parents[2] / "upstream" / "NAB" / "data" / "realAWSCloudwatch" / "ec2_cpu_utilization_ac20cd.csv"
+    if not csv_path.exists():
+        import pytest
+        pytest.skip("upstream NAB data not checked out")
     nab_spec = importlib.util.spec_from_file_location(
         "verify_nab", Path(__file__).parents[1] / "src" / "verify_nab.py"
     )
     assert nab_spec and nab_spec.loader
     nab = importlib.util.module_from_spec(nab_spec)
     nab_spec.loader.exec_module(nab)
-    csv_path = Path(__file__).parents[2] / "upstream" / "NAB" / "data" / "realAWSCloudwatch" / "ec2_cpu_utilization_ac20cd.csv"
     result = nab.verify(csv_path)
     assert result["sliding_over_atc"] > 1
     assert result["discount_over_atc"] > result["sliding_over_atc"]
@@ -123,6 +126,10 @@ def test_nab_source_provenance_requires_full_command_and_plots(tmp_path):
 
 
 def test_clean_room_figure3_algorithms_match_pinned_source_on_fixed_draw():
+    upstream_file = Path(__file__).parents[2] / "upstream" / "icml" / "atc_scaling_scenarios_dense_adver.py"
+    if not upstream_file.exists():
+        import pytest
+        pytest.skip("upstream source not checked out")
     bridge_spec = importlib.util.spec_from_file_location(
         "verify_figure3_independent", Path(__file__).parents[1] / "src" / "verify_figure3_independent.py"
     )
