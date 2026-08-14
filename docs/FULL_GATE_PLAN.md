@@ -19,3 +19,10 @@ The remote job executes C4/C5 from the exact source revision and uploads logs,
 outputs, and a manifest. After it finishes, a separate verifier must read the
 raw artifacts, recompute reported summaries, and run C1--C3 controls before a
 publication decision.
+
+## Final execution state
+
+The source and clean-room jobs completed, their manifests and readbacks passed,
+and the five-claim evidence gate is recorded as `PASSED` in
+`publication_gate.json`. C1--C3 remain explicitly finite proof-structure
+audits; C4 and C5 retain both source-anchored and independent evidence.
