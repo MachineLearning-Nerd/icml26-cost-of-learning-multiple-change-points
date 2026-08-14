@@ -1,0 +1,45 @@
+{
+  "claim_results": {
+    "C1": "VERIFIED_SCOPED_THEOREM_4_1_AUDIT",
+    "C2": "VERIFIED_SCOPED_THEOREM_4_2_AUDIT",
+    "C3": "VERIFIED_SCOPED_LEMMA_3_1_AUDIT",
+    "C4": "VERIFIED_SCOPED_SOURCE_AND_CLEANROOM",
+    "C5": "VERIFIED_SCOPED_SOURCE_AND_INDEPENDENT_NAB"
+  },
+  "claims_blocked": 0,
+  "claims_falsified": 0,
+  "claims_verified_scoped": 5,
+  "evidence": {
+    "cleanroom_bundle": "outputs/cleanroom_full_verification.json",
+    "nab_audit": "outputs/nab_verification.json",
+    "source_bundle": "outputs/source_full_bundle_verification.json",
+    "source_revision": "dec89de28ab566f407b9ead6a4797cee221d5bcc"
+  },
+  "evidence_release_gate": "PASSED",
+  "overall_status": "VERIFIED_SCOPED",
+  "paper": {
+    "arxiv": "2602.11406v2",
+    "authors": [
+      "Tomer Gafni",
+      "Garud Iyengar",
+      "Assaf Zeevi"
+    ],
+    "openreview_id": "xQLcklRDfM",
+    "title": "The Cost of Learning Under Multiple Change Points"
+  },
+  "publication": {
+    "external_score_claimed": false,
+    "status": "PUBLIC_GITHUB_HANDOFF_ONLY"
+  },
+  "recorded_local_tests_passed": true,
+  "repository": {
+    "default_branch": "main",
+    "original_name": "icml26-repro-xQLcklRDfM-atc",
+    "owner": "MachineLearning-Nerd",
+    "target_name": "icml26-cost-of-learning-multiple-change-points"
+  },
+  "schema_version": 2,
+  "scope": "C1-C3 are finite proof-structure audits; C4-C5 retain pinned-source and independent evidence. No universal theorem proof or author-code equivalence is claimed.",
+  "strict_paper_gate": "NOT_READY",
+  "substantive_claims": 5
+}
