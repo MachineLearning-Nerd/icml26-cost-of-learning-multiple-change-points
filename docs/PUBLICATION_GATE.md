@@ -14,6 +14,6 @@ The evidence-release gate is **PASSED**. The overall release is **VERIFIED_SCOPE
 | C5 independent result | Hash-pinned CSV, fixed segment target, independent baseline comparison, raw-target control | pass |
 | Local tests | Final recorded test results | pass |
 | Provenance disclosure | Source pin, clean-room boundary, limitations, and negative controls | pass |
-| Public handoff | GitHub target metadata, branch namespace, commit attribution, and remote readback | pending final publication step |
+| Public handoff | GitHub target metadata, branch namespace, commit attribution, and remote readback | pass |
 
 No reduced simulation, theorem formula alone, or NAB result alone is used as the release gate. The aggregate gate must continue to require all five claims and their declared controls.
